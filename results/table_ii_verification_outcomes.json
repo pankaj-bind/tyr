@@ -1,0 +1,307 @@
+{
+ "table": {
+  "GPT-5": {
+   "source_verdict_counts": {
+    "UNSAT": 56,
+    "SAT": 26,
+    "WARNING": 97,
+    "ERROR": 65,
+    "TIMEOUT": 6,
+    "blank": 0
+   },
+   "table_ii_counts": {
+    "UNSAT": 56,
+    "SAT": 26,
+    "WARNING": 97,
+    "ERROR": 71
+   },
+   "table_ii_percent": {
+    "unsat": 22.4,
+    "sat": 10.4,
+    "warning": 38.8,
+    "error": 28.4
+   }
+  },
+  "Gemini 2.5 Flash": {
+   "source_verdict_counts": {
+    "UNSAT": 55,
+    "SAT": 41,
+    "WARNING": 64,
+    "ERROR": 85,
+    "TIMEOUT": 4,
+    "blank": 1
+   },
+   "table_ii_counts": {
+    "UNSAT": 55,
+    "SAT": 41,
+    "WARNING": 64,
+    "ERROR": 90
+   },
+   "table_ii_percent": {
+    "unsat": 22.0,
+    "sat": 16.4,
+    "warning": 25.6,
+    "error": 36.0
+   }
+  },
+  "Codestral": {
+   "source_verdict_counts": {
+    "UNSAT": 56,
+    "SAT": 58,
+    "WARNING": 62,
+    "ERROR": 68,
+    "TIMEOUT": 6,
+    "blank": 0
+   },
+   "table_ii_counts": {
+    "UNSAT": 56,
+    "SAT": 58,
+    "WARNING": 62,
+    "ERROR": 74
+   },
+   "table_ii_percent": {
+    "unsat": 22.4,
+    "sat": 23.2,
+    "warning": 24.8,
+    "error": 29.6
+   }
+  },
+  "DeepSeek R1": {
+   "source_verdict_counts": {
+    "UNSAT": 51,
+    "SAT": 42,
+    "WARNING": 81,
+    "ERROR": 71,
+    "TIMEOUT": 5,
+    "blank": 0
+   },
+   "table_ii_counts": {
+    "UNSAT": 51,
+    "SAT": 42,
+    "WARNING": 81,
+    "ERROR": 76
+   },
+   "table_ii_percent": {
+    "unsat": 20.4,
+    "sat": 16.8,
+    "warning": 32.4,
+    "error": 30.4
+   }
+  },
+  "Grok 3": {
+   "source_verdict_counts": {
+    "UNSAT": 49,
+    "SAT": 67,
+    "WARNING": 72,
+    "ERROR": 55,
+    "TIMEOUT": 7,
+    "blank": 0
+   },
+   "table_ii_counts": {
+    "UNSAT": 49,
+    "SAT": 67,
+    "WARNING": 72,
+    "ERROR": 62
+   },
+   "table_ii_percent": {
+    "unsat": 19.6,
+    "sat": 26.8,
+    "warning": 28.8,
+    "error": 24.8
+   }
+  },
+  "DeepSeek V3": {
+   "source_verdict_counts": {
+    "UNSAT": 47,
+    "SAT": 53,
+    "WARNING": 75,
+    "ERROR": 70,
+    "TIMEOUT": 4,
+    "blank": 1
+   },
+   "table_ii_counts": {
+    "UNSAT": 47,
+    "SAT": 53,
+    "WARNING": 75,
+    "ERROR": 75
+   },
+   "table_ii_percent": {
+    "unsat": 18.8,
+    "sat": 21.2,
+    "warning": 30.0,
+    "error": 30.0
+   }
+  },
+  "GPT-4.1": {
+   "source_verdict_counts": {
+    "UNSAT": 35,
+    "SAT": 46,
+    "WARNING": 77,
+    "ERROR": 87,
+    "TIMEOUT": 5,
+    "blank": 0
+   },
+   "table_ii_counts": {
+    "UNSAT": 35,
+    "SAT": 46,
+    "WARNING": 77,
+    "ERROR": 92
+   },
+   "table_ii_percent": {
+    "unsat": 14.0,
+    "sat": 18.4,
+    "warning": 30.8,
+    "error": 36.8
+   }
+  },
+  "o4-mini": {
+   "source_verdict_counts": {
+    "UNSAT": 37,
+    "SAT": 52,
+    "WARNING": 81,
+    "ERROR": 75,
+    "TIMEOUT": 5,
+    "blank": 0
+   },
+   "table_ii_counts": {
+    "UNSAT": 37,
+    "SAT": 52,
+    "WARNING": 81,
+    "ERROR": 80
+   },
+   "table_ii_percent": {
+    "unsat": 14.8,
+    "sat": 20.8,
+    "warning": 32.4,
+    "error": 32.0
+   }
+  },
+  "o3": {
+   "source_verdict_counts": {
+    "UNSAT": 37,
+    "SAT": 47,
+    "WARNING": 79,
+    "ERROR": 84,
+    "TIMEOUT": 3,
+    "blank": 0
+   },
+   "table_ii_counts": {
+    "UNSAT": 37,
+    "SAT": 47,
+    "WARNING": 79,
+    "ERROR": 87
+   },
+   "table_ii_percent": {
+    "unsat": 14.8,
+    "sat": 18.8,
+    "warning": 31.6,
+    "error": 34.8
+   }
+  },
+  "Gemini 2.5 Pro": {
+   "source_verdict_counts": {
+    "UNSAT": 42,
+    "SAT": 37,
+    "WARNING": 65,
+    "ERROR": 101,
+    "TIMEOUT": 5,
+    "blank": 0
+   },
+   "table_ii_counts": {
+    "UNSAT": 42,
+    "SAT": 37,
+    "WARNING": 65,
+    "ERROR": 106
+   },
+   "table_ii_percent": {
+    "unsat": 16.8,
+    "sat": 14.8,
+    "warning": 26.0,
+    "error": 42.4
+   }
+  },
+  "Llama 3.1 405B": {
+   "source_verdict_counts": {
+    "UNSAT": 41,
+    "SAT": 88,
+    "WARNING": 56,
+    "ERROR": 56,
+    "TIMEOUT": 8,
+    "blank": 1
+   },
+   "table_ii_counts": {
+    "UNSAT": 41,
+    "SAT": 88,
+    "WARNING": 56,
+    "ERROR": 65
+   },
+   "table_ii_percent": {
+    "unsat": 16.4,
+    "sat": 35.2,
+    "warning": 22.4,
+    "error": 26.0
+   }
+  }
+ },
+ "model_count": 11,
+ "runs_per_model": 250,
+ "total_runs": 2750,
+ "aggregation_rule": "For Table II, source verdict TIMEOUT and blank verdict are added to ERROR; the source counts remain present for inspection. Percentages use 250 rows per model and are rounded to one decimal place.",
+ "provenance": {
+  "schema": "https://github.com/ASSERT-KTH/assert-research-agent/blob/main/schemas/provenance-v1.json",
+  "command": [
+   "python",
+   "scripts/derive_table_ii.py"
+  ],
+  "cwd": ".",
+  "inputs": [
+   {
+    "path": "data/verified/github_gpt_5.csv",
+    "sha256": "1f0098ccad4a40dff3d9736be7669cb01a608864a02d14b1c73473080894b4df"
+   },
+   {
+    "path": "data/verified/gemini_gemini_2_5_flash.csv",
+    "sha256": "2dde15f9b068a30440f5321079a89158e5faf823a1fa969e4615b7d620d17ddf"
+   },
+   {
+    "path": "data/verified/github_codestral_2501.csv",
+    "sha256": "f05f9f2c62a353ded1d70fd37752fd0165bfeffc47de208f00b9124c32b4b00d"
+   },
+   {
+    "path": "data/verified/github_deepseek_r1_0528.csv",
+    "sha256": "84c24ad5c9c4997f324dd251d04a3c2cfdb8a9c168b6fb041ae09bed5ddbeff2"
+   },
+   {
+    "path": "data/verified/github_grok_3.csv",
+    "sha256": "8266791b53d8b6ce397078868742984ca2553a633dfad0de0c259b43a5b63cb4"
+   },
+   {
+    "path": "data/verified/github_deepseek_v3_0324.csv",
+    "sha256": "5cf0be604560098e1c78f3132803997409699afb4c4c4acf03c2e6a8295a9390"
+   },
+   {
+    "path": "data/verified/github_gpt_4_1.csv",
+    "sha256": "036800ea9aecb0300191e90dbe7e2cfa8fc3740277be617cbb786af5665cb977"
+   },
+   {
+    "path": "data/verified/github_o4_mini.csv",
+    "sha256": "890e3228ab3ebd478f42483aa90aff0a7f336b8069bce0f378f5baf35d8add53"
+   },
+   {
+    "path": "data/verified/github_o3.csv",
+    "sha256": "0c51c312f19654d0b0ea59952d97f7031a62375aaf52586cf79fd04f081e95f3"
+   },
+   {
+    "path": "data/verified/gemini_gemini_2_5_pro.csv",
+    "sha256": "6978b826b98e872bf2dbc6c7a515ed20b4e97d97db37c4858a7bb5a8a75bacdb"
+   },
+   {
+    "path": "data/verified/github_meta_llama_3_1_405b_instruct.csv",
+    "sha256": "afcba14ad9e698ae670781513dee5c5288061f49d59d0cedaa92bde51c3c3fb7"
+   }
+  ],
+  "commit": "5e6d619f3107455748441df9b85fceae10351286",
+  "now": "2026-12-25T08:00:34+00:00",
+  "osaudit": "0.9.0"
+ }
+}

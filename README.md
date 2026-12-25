@@ -28,9 +28,9 @@
 | GPT-5 | 22.4 | 10.4 | 38.8 | 28.4 |
 | Gemini 2.5 Flash | 22.0 | 16.4 | 25.6 | 36.0 |
 | Codestral | 22.4 | 23.2 | 24.8 | 29.6 |
-| DeepSeek R1 | 20.4 | 16.8 | 32.0 | 30.8 |
-| Grok 3 | 19.6 | 26.4 | 28.8 | 25.2 |
-| DeepSeek V3 | 18.8 | 20.8 | 28.8 | 31.6 |
+| DeepSeek R1 | 20.4 | 16.8 | 32.4 | 30.4 |
+| Grok 3 | 19.6 | 26.8 | 28.8 | 24.8 |
+| DeepSeek V3 | 18.8 | 21.2 | 30.0 | 30.0 |
 | GPT-4.1 | 14.0 | 18.4 | 30.8 | 36.8 |
 | o4-mini | 14.8 | 20.8 | 32.4 | 32.0 |
 | o3 | 14.8 | 18.8 | 31.6 | 34.8 |
@@ -38,6 +38,38 @@
 | Llama 3.1 405B | 16.4 | 35.2 | 22.4 | 26.0 |
 
 Even GPT-5, the best-performing model, still produced semantically incorrect "optimizations"
+
+Table II is reproduced from the 11 committed verified CSV files by
+`scripts/derive_table_ii.py`. The reported ERROR column includes source rows
+whose verdict is `ERROR`, `TIMEOUT`, or blank; the JSON result retains each
+source count separately. Regenerate the provenance-bearing result from the
+repository root with:
+
+```bash
+osaudit run \
+  --input data/verified/github_gpt_5.csv \
+  --input data/verified/gemini_gemini_2_5_flash.csv \
+  --input data/verified/github_codestral_2501.csv \
+  --input data/verified/github_deepseek_r1_0528.csv \
+  --input data/verified/github_grok_3.csv \
+  --input data/verified/github_deepseek_v3_0324.csv \
+  --input data/verified/github_gpt_4_1.csv \
+  --input data/verified/github_o4_mini.csv \
+  --input data/verified/github_o3.csv \
+  --input data/verified/gemini_gemini_2_5_pro.csv \
+  --input data/verified/github_meta_llama_3_1_405b_instruct.csv \
+  -o results/table_ii_verification_outcomes.json -- \
+  python scripts/derive_table_ii.py
+```
+
+The paper PDF's Table I category split has no matching derivation in this
+repository. The committed benchmark currently has 18 category labels; no
+mapping to the PDF's eight grouped rows is asserted here. The paper's 400-input
+fallback, 2.5-second average fallback time, 13-second maximum, and 5,981 ms
+example also lack their original measurement logs in this repository.
+`osaudit.toml` audits the PDF and the Table II result; these unsupported claims
+remain audit findings pending the paper author's source data or revision.
+
 ## How It Works
 
 **Stage 1 -- Symbolic Verification (Z3 BMC):**

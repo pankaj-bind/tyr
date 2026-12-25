@@ -1,0 +1,20 @@
+schema = "https://github.com/ASSERT-KTH/assert-research-agent/blob/main/schemas/audit-v1.json"
+quotes = []
+
+[paper]
+pdf = "paper.pdf"
+
+[results]
+files = ["results/table_ii_verification_outcomes.json"]
+instruments = ["scripts/derive_table_ii.py"]
+
+[numbers]
+derive = []
+allow = []
+
+[study]
+prereg = "prereg"
+explore = "explore"
+experiments = "experiments"
+results = "results"
+report = []
