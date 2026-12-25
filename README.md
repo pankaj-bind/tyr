@@ -64,11 +64,24 @@ osaudit run \
 
 The paper PDF's Table I category split has no matching derivation in this
 repository. The committed benchmark currently has 18 category labels; no
-mapping to the PDF's eight grouped rows is asserted here. The paper's 400-input
-fallback, 2.5-second average fallback time, 13-second maximum, and 5,981 ms
-example also lack their original measurement logs in this repository.
-`osaudit.toml` audits the PDF and the Table II result; these unsupported claims
-remain audit findings pending the paper author's source data or revision.
+mapping to the PDF's eight grouped rows is asserted here. The fallback-count
+distribution is reproduced from the verified CSVs' `error_detail` fields in
+`results/fallback_input_distribution.json`: 763 records report 24 inputs, 314
+report 400, and 29 report 500. The current fallback generator uses its input
+pool for one parameter (30 scalar or 24 list inputs), 400 combinations for two
+parameters, and 500 samples for three or more. Reproduce that result and its
+provenance with:
+
+```bash
+osaudit run --input data/verified -o results/fallback_input_distribution.json -- \
+  python scripts/derive_fallback_input_distribution.py
+```
+
+The PDF's repeated fixed 400-input description therefore needs co-author
+review. The repository has no separate fallback-duration measurements for the
+claimed 2.5-second average, 13-second maximum, or 5,981 ms figure example.
+`osaudit.toml` audits the PDF and both structured result files; these claims
+remain audit findings pending aligned source data or a paper revision.
 
 ## How It Works
 

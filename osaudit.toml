@@ -9,8 +9,470 @@ files = ["results/table_ii_verification_outcomes.json"]
 instruments = ["scripts/derive_table_ii.py"]
 
 [numbers]
-derive = []
-allow = []
+
+[[numbers.allow]]
+value = "2"
+reason = "Exponent in asymptotic complexity notation; not an experimental count."
+file = "paper.pdf"
+line = 1
+occurrence = 1
+
+[[numbers.allow]]
+value = "2"
+reason = "Exponent in asymptotic complexity notation; not an experimental count."
+file = "paper.pdf"
+line = 1
+occurrence = 2
+
+[[numbers.allow]]
+value = "2.5"
+reason = "Part of the Gemini 2.5 model identifier."
+file = "paper.pdf"
+line = 1
+occurrence = 1
+
+[[numbers.allow]]
+value = "2.5"
+reason = "Part of the Gemini 2.5 model identifier."
+file = "paper.pdf"
+line = 1
+occurrence = 2
+
+[[numbers.allow]]
+value = "3.1"
+reason = "Part of the Llama 3.1 model identifier."
+file = "paper.pdf"
+line = 1
+occurrence = 1
+
+[[numbers.allow]]
+value = "3.1"
+reason = "Part of the Llama 3.1 model identifier."
+file = "paper.pdf"
+line = 1
+occurrence = 2
+
+[[numbers.allow]]
+value = "3.1"
+reason = "Part of the Llama 3.1 model identifier."
+file = "paper.pdf"
+line = 1
+occurrence = 3
+
+[[numbers.allow]]
+value = "2"
+reason = "Reference and equation identifiers, and exponents in asymptotic notation."
+file = "paper.pdf"
+line = 2
+occurrence = 1
+
+[[numbers.allow]]
+value = "2"
+reason = "Reference and equation identifiers, and exponents in asymptotic notation."
+file = "paper.pdf"
+line = 2
+occurrence = 2
+
+[[numbers.allow]]
+value = "2"
+reason = "Reference and equation identifiers, and exponents in asymptotic notation."
+file = "paper.pdf"
+line = 2
+occurrence = 3
+
+[[numbers.allow]]
+value = "2"
+reason = "Reference and equation identifiers, and exponents in asymptotic notation."
+file = "paper.pdf"
+line = 2
+occurrence = 4
+
+[[numbers.allow]]
+value = "2.5"
+reason = "Part of the Gemini 2.5 model identifier."
+file = "paper.pdf"
+line = 2
+
+[[numbers.allow]]
+value = "2"
+reason = "Equation and reference identifiers, and exponents in asymptotic notation."
+file = "paper.pdf"
+line = 3
+
+[[numbers.allow]]
+value = "2.5"
+reason = "Part of the Gemini 2.5 model identifier."
+file = "paper.pdf"
+line = 3
+
+[[numbers.allow]]
+value = "3.1"
+reason = "Part of the Llama 3.1 model identifier."
+file = "paper.pdf"
+line = 3
+
+[[numbers.allow]]
+value = "4.1"
+reason = "Part of the GPT-4.1 model identifier."
+file = "paper.pdf"
+line = 3
+
+[[numbers.allow]]
+value = "9"
+reason = "Reference and equation identifiers in the methods discussion."
+file = "paper.pdf"
+line = 3
+
+[[numbers.allow]]
+value = "10"
+reason = "Method settings (symbolic range bound and solver timeout), plus equation label (10); Table I count occurrences remain unallowed."
+file = "paper.pdf"
+line = 3
+occurrence = 1
+
+[[numbers.allow]]
+value = "10"
+reason = "Method settings (symbolic range bound and solver timeout), plus equation label (10); Table I count occurrences remain unallowed."
+file = "paper.pdf"
+line = 3
+occurrence = 2
+
+[[numbers.allow]]
+value = "10"
+reason = "Method settings (symbolic range bound and solver timeout), plus equation label (10); Table I count occurrences remain unallowed."
+file = "paper.pdf"
+line = 3
+occurrence = 8
+
+[[numbers.allow]]
+value = "500"
+reason = "Upper endpoint of the documented method's fallback sample range; also present in the current instrument for 3+ parameters."
+file = "paper.pdf"
+line = 3
+
+[[numbers.allow]]
+value = "2"
+reason = "Figure identifier and exponent in asymptotic complexity notation."
+file = "paper.pdf"
+line = 4
+occurrence = 1
+
+[[numbers.allow]]
+value = "2"
+reason = "Figure identifier and exponent in asymptotic complexity notation."
+file = "paper.pdf"
+line = 4
+occurrence = 2
+
+[[numbers.allow]]
+value = "3.1"
+reason = "Part of the Llama 3.1 model identifier."
+file = "paper.pdf"
+line = 4
+
+[[numbers.allow]]
+value = "10"
+reason = "Solver timeout parameter; the distinct claim that error rates exceed 10% is not allowlisted."
+file = "paper.pdf"
+line = 4
+
+[[numbers.allow]]
+value = "2.5"
+reason = "Part of a Gemini 2.5 model identifier; the separate 2.5-second runtime claim remains unallowlisted."
+file = "paper.pdf"
+line = 5
+occurrence = 1
+
+[[numbers.allow]]
+value = "2.5"
+reason = "Part of a Gemini 2.5 model identifier; the separate 2.5-second runtime claim remains unallowlisted."
+file = "paper.pdf"
+line = 5
+occurrence = 2
+
+[[numbers.allow]]
+value = "2.5"
+reason = "Part of a Gemini 2.5 model identifier; the separate 2.5-second runtime claim remains unallowlisted."
+file = "paper.pdf"
+line = 5
+occurrence = 4
+
+[[numbers.allow]]
+value = "3.1"
+reason = "Part of the Llama 3.1 model identifier."
+file = "paper.pdf"
+line = 5
+occurrence = 1
+
+[[numbers.allow]]
+value = "3.1"
+reason = "Part of the Llama 3.1 model identifier."
+file = "paper.pdf"
+line = 5
+occurrence = 2
+
+[[numbers.allow]]
+value = "3.1"
+reason = "Part of the Llama 3.1 model identifier."
+file = "paper.pdf"
+line = 5
+occurrence = 3
+
+[[numbers.allow]]
+value = "4.1"
+reason = "Part of the GPT-4.1 model identifier."
+file = "paper.pdf"
+line = 5
+
+[[numbers.allow]]
+value = "3.5"
+reason = "Part of the Claude 3.5 model identifier."
+file = "paper.pdf"
+line = 5
+
+[[numbers.allow]]
+value = "10"
+reason = "Solver timeout parameter declared in the paper and backend configuration; runtime upper-bound claims remain unallowlisted."
+file = "paper.pdf"
+line = 5
+occurrence = 1
+
+[[numbers.allow]]
+value = "10"
+reason = "Solver timeout parameter declared in the paper and backend configuration; runtime upper-bound claims remain unallowlisted."
+file = "paper.pdf"
+line = 5
+occurrence = 2
+
+[[numbers.allow]]
+value = "19"
+reason = "Reference number in the bibliography."
+file = "paper.pdf"
+line = 6
+occurrence = 1
+
+[[numbers.allow]]
+value = "19"
+reason = "Reference number in the bibliography."
+file = "paper.pdf"
+line = 6
+occurrence = 2
+
+[[numbers.allow]]
+value = "1976"
+reason = "Publication year in the cited reference list."
+file = "paper.pdf"
+line = 6
+
+[[numbers.allow]]
+value = "1998"
+reason = "Publication year in the cited reference list."
+file = "paper.pdf"
+line = 6
+
+[[numbers.allow]]
+value = "1999"
+reason = "Publication year in the cited reference list."
+file = "paper.pdf"
+line = 6
+
+[[numbers.allow]]
+value = "2003"
+reason = "Publication year in the cited reference list."
+file = "paper.pdf"
+line = 6
+
+[[numbers.allow]]
+value = "2005"
+reason = "Publication year in the cited reference list."
+file = "paper.pdf"
+line = 6
+occurrence = 1
+
+[[numbers.allow]]
+value = "2005"
+reason = "Publication year in the cited reference list."
+file = "paper.pdf"
+line = 6
+occurrence = 2
+
+[[numbers.allow]]
+value = "2007"
+reason = "Publication year in the cited reference list."
+file = "paper.pdf"
+line = 6
+
+[[numbers.allow]]
+value = "2008"
+reason = "Publication year in the cited reference list."
+file = "paper.pdf"
+line = 6
+occurrence = 1
+
+[[numbers.allow]]
+value = "2008"
+reason = "Publication year in the cited reference list."
+file = "paper.pdf"
+line = 6
+occurrence = 2
+
+[[numbers.allow]]
+value = "2008"
+reason = "Publication year in the cited reference list."
+file = "paper.pdf"
+line = 6
+occurrence = 3
+
+[[numbers.allow]]
+value = "2009"
+reason = "Publication year in the cited reference list."
+file = "paper.pdf"
+line = 6
+
+[[numbers.allow]]
+value = "2011"
+reason = "Publication year in the cited reference list."
+file = "paper.pdf"
+line = 6
+
+[[numbers.allow]]
+value = "2012"
+reason = "Publication year in the cited reference list."
+file = "paper.pdf"
+line = 6
+
+[[numbers.allow]]
+value = "2014"
+reason = "Publication year in the cited reference list."
+file = "paper.pdf"
+line = 6
+occurrence = 1
+
+[[numbers.allow]]
+value = "2014"
+reason = "Publication year in the cited reference list."
+file = "paper.pdf"
+line = 6
+occurrence = 2
+
+[[numbers.allow]]
+value = "2016"
+reason = "Publication year in the cited reference list."
+file = "paper.pdf"
+line = 6
+
+[[numbers.allow]]
+value = "2018"
+reason = "Publication year in the cited reference list."
+file = "paper.pdf"
+line = 6
+occurrence = 1
+
+[[numbers.allow]]
+value = "2018"
+reason = "Publication year in the cited reference list."
+file = "paper.pdf"
+line = 6
+occurrence = 2
+
+[[numbers.allow]]
+value = "2018"
+reason = "Publication year in the cited reference list."
+file = "paper.pdf"
+line = 6
+occurrence = 3
+
+[[numbers.allow]]
+value = "2020"
+reason = "Publication year in the cited reference list."
+file = "paper.pdf"
+line = 6
+
+[[numbers.allow]]
+value = "2021"
+reason = "Publication year in the cited reference list."
+file = "paper.pdf"
+line = 6
+occurrence = 1
+
+[[numbers.allow]]
+value = "2021"
+reason = "Publication year in the cited reference list."
+file = "paper.pdf"
+line = 6
+occurrence = 2
+
+[[numbers.allow]]
+value = "2022"
+reason = "Publication year in the cited reference list."
+file = "paper.pdf"
+line = 6
+occurrence = 1
+
+[[numbers.allow]]
+value = "2022"
+reason = "Publication year in the cited reference list."
+file = "paper.pdf"
+line = 6
+occurrence = 2
+
+[[numbers.allow]]
+value = "2023"
+reason = "Publication year in the cited reference list."
+file = "paper.pdf"
+line = 6
+occurrence = 1
+
+[[numbers.allow]]
+value = "2023"
+reason = "Publication year in the cited reference list."
+file = "paper.pdf"
+line = 6
+occurrence = 2
+
+[[numbers.allow]]
+value = "2024"
+reason = "Publication year in the cited reference list."
+file = "paper.pdf"
+line = 6
+occurrence = 1
+
+[[numbers.allow]]
+value = "2024"
+reason = "Publication year in the cited reference list."
+file = "paper.pdf"
+line = 6
+occurrence = 2
+
+[[numbers.allow]]
+value = "2026"
+reason = "Publication year in the cited reference list."
+file = "paper.pdf"
+line = 6
+
+[[numbers.allow]]
+value = "2107.03374"
+reason = "arXiv identifier in the cited reference list."
+file = "paper.pdf"
+line = 6
+
+[[numbers.allow]]
+value = "2308.12950"
+reason = "arXiv identifier in the cited reference list."
+file = "paper.pdf"
+line = 6
+
+[[numbers.allow]]
+value = "378"
+reason = "Journal volume in the cited reference list."
+file = "paper.pdf"
+line = 6
+
+[[numbers.allow]]
+value = "6624"
+reason = "Journal issue in the cited reference list."
+file = "paper.pdf"
+line = 6
 
 [study]
 prereg = "prereg"
