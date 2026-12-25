@@ -7,10 +7,10 @@
   "500": 29
  },
  "current_generator_input_counts": {
-  "one_scalar_parameter": 30,
-  "one_list_parameter": 24,
-  "two_scalar_parameters": 400,
-  "three_scalar_parameters": 500
+  "one_scalar_parameter": "30",
+  "one_list_parameter": "24",
+  "two_scalar_parameters": "400",
+  "three_scalar_parameters": "500"
  },
  "interpretation": "Historical CSV error_detail records show multiple fallback sizes. The current generator returns a type-pool-sized set for one parameter, 20x20 inputs for two parameters, and 500 random tuples for three or more.",
  "provenance": {
@@ -26,8 +26,8 @@
     "sha256": "17a9aa5c807ae2c9751edbff454aae6623d69f553f3133e4be8b85fe4ce115b3"
    }
   ],
-  "commit": "45c41d280d51defa004decb09dd0bacc011bf0bd",
-  "now": "2026-12-25T08:43:34+00:00",
+  "commit": "e373847850fa50d0672388bd704dabd795f8a730",
+  "now": "2026-12-25T08:58:33+00:00",
   "osaudit": "0.9.0"
  }
 }
