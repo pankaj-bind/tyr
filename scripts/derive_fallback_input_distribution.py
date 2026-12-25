@@ -12,7 +12,7 @@ import csv
 import json
 import re
 import sys
-from collections import Counter, defaultdict
+from collections import Counter
 from pathlib import Path
 
 
@@ -59,7 +59,6 @@ def current_generator_counts() -> dict[str, int]:
 
 def result() -> dict[str, object]:
     counts: Counter[int] = Counter()
-    by_model: dict[str, Counter[int]] = defaultdict(Counter)
     row_counts: dict[str, int] = {}
 
     for model, filename in MODEL_FILES.items():
@@ -84,7 +83,6 @@ def result() -> dict[str, object]:
             if matches:
                 n = int(matches[0])
                 counts[n] += 1
-                by_model[model][n] += 1
 
     total_rows = sum(row_counts.values())
     return {
@@ -92,10 +90,6 @@ def result() -> dict[str, object]:
         "fallback_records_with_recorded_input_count": sum(counts.values()),
         "recorded_input_count_distribution": {
             str(n): counts[n] for n in sorted(counts)
-        },
-        "recorded_input_count_by_model": {
-            model: {str(n): per_model[n] for n in sorted(per_model)}
-            for model, per_model in sorted(by_model.items())
         },
         "current_generator_input_counts": current_generator_counts(),
         "interpretation": (

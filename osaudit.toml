@@ -5,8 +5,28 @@ quotes = []
 pdf = "paper.pdf"
 
 [results]
-files = ["results/table_ii_verification_outcomes.json"]
+files = [
+  "results/table_ii_verification_outcomes.json",
+  "results/fallback_input_distribution.json",
+]
+instruments = [
+  "scripts/derive_table_ii.py",
+  "scripts/derive_fallback_input_distribution.py",
+  "backend/verifier/concrete_fallback.py",
+  "backend/config.py",
+]
+
+[[results.depends]]
+file = 'results\table_ii_verification_outcomes.json'
 instruments = ["scripts/derive_table_ii.py"]
+
+[[results.depends]]
+file = 'results\fallback_input_distribution.json'
+instruments = [
+  "scripts/derive_fallback_input_distribution.py",
+  "backend/verifier/concrete_fallback.py",
+  "backend/config.py",
+]
 
 [numbers]
 
