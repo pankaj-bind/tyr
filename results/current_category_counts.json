@@ -1,0 +1,42 @@
+{
+ "record_count": 250,
+ "category_count": 18,
+ "current_category_counts": {
+  "advanced": 15,
+  "array-transform": 19,
+  "bitmasking": 1,
+  "combinatorics": 4,
+  "competition": 20,
+  "dynamic-programming": 52,
+  "frequency": 21,
+  "greedy": 1,
+  "hash-map": 17,
+  "math": 2,
+  "order-statistics": 12,
+  "pair-finding": 24,
+  "prefix-sum": 14,
+  "set-operations": 12,
+  "sliding-window": 10,
+  "sorting": 4,
+  "subarray": 21,
+  "two-pointer": 1
+ },
+ "scope": "Current category inventory from data/benchmarks/tyr_benchmark_250.json. The PDF's Table I uses an older split; no mapping to its eight rows is asserted.",
+ "provenance": {
+  "schema": "https://github.com/ASSERT-KTH/assert-research-agent/blob/main/schemas/provenance-v1.json",
+  "command": [
+   "python",
+   "scripts/derive_current_category_counts.py"
+  ],
+  "cwd": ".",
+  "inputs": [
+   {
+    "path": "data/benchmarks/tyr_benchmark_250.json",
+    "sha256": "4ff6cb6a7ad8847d6dc6e02a19d376e6eae35bf3ec01b918478d91e093257aea"
+   }
+  ],
+  "commit": "2488201cafcee99812d6f672e40f28c113e074e7",
+  "now": "2026-12-25T08:49:15+00:00",
+  "osaudit": "0.9.0"
+ }
+}
