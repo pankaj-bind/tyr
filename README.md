@@ -63,8 +63,18 @@ osaudit run \
 ```
 
 The paper PDF's Table I category split has no matching derivation in this
-repository. The committed benchmark currently has 18 category labels; no
-mapping to the PDF's eight grouped rows is asserted here. The fallback-count
+repository. `scripts/derive_current_category_counts.py` inventories the 18
+categories in the current benchmark JSON and writes
+`results/current_category_counts.json`; it does not reconstruct the PDF's
+older eight-row split. Reproduce it with:
+
+```bash
+osaudit run --input data/benchmarks/tyr_benchmark_250.json \
+  -o results/current_category_counts.json -- \
+  python scripts/derive_current_category_counts.py
+```
+
+The fallback-count
 distribution is reproduced from the verified CSVs' `error_detail` fields in
 `results/fallback_input_distribution.json`: 763 records report 24 inputs, 314
 report 400, and 29 report 500. The current fallback generator uses its input

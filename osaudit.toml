@@ -8,10 +8,12 @@ pdf = "paper.pdf"
 files = [
   "results/table_ii_verification_outcomes.json",
   "results/fallback_input_distribution.json",
+  "results/current_category_counts.json",
 ]
 instruments = [
   "scripts/derive_table_ii.py",
   "scripts/derive_fallback_input_distribution.py",
+  "scripts/derive_current_category_counts.py",
   "backend/verifier/concrete_fallback.py",
   "backend/config.py",
 ]
@@ -27,6 +29,10 @@ instruments = [
   "backend/verifier/concrete_fallback.py",
   "backend/config.py",
 ]
+
+[[results.depends]]
+file = 'results\current_category_counts.json'
+instruments = ["scripts/derive_current_category_counts.py"]
 
 [numbers]
 
