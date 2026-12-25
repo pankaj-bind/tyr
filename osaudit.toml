@@ -44,6 +44,111 @@ line = 1
 occurrence = 1
 
 [[numbers.allow]]
+value = "1"
+reason = "Equation, figure-stage, and numbered-definition references on PDF page 2; not empirical measurements."
+file = "paper.pdf"
+line = 2
+occurrence = 1
+
+[[numbers.allow]]
+value = "1"
+reason = "Equation, figure-stage, and numbered-definition references on PDF page 2; not empirical measurements."
+file = "paper.pdf"
+line = 2
+occurrence = 2
+
+[[numbers.allow]]
+value = "1"
+reason = "Equation, figure-stage, and numbered-definition references on PDF page 2; not empirical measurements."
+file = "paper.pdf"
+line = 2
+occurrence = 3
+
+[[numbers.allow]]
+value = "1"
+reason = "Equation, figure-stage, and numbered-definition references on PDF page 2; not empirical measurements."
+file = "paper.pdf"
+line = 2
+occurrence = 4
+
+[[numbers.allow]]
+value = "1"
+reason = "Equation, figure-stage, and numbered-definition references on PDF page 2; not empirical measurements."
+file = "paper.pdf"
+line = 2
+occurrence = 5
+
+[[numbers.allow]]
+value = "1"
+reason = "Equation, figure-stage, and numbered-definition references on PDF page 2; not empirical measurements."
+file = "paper.pdf"
+line = 2
+occurrence = 6
+
+[[numbers.allow]]
+value = "4"
+reason = "Citation and pipeline-stage identifiers on PDF page 2; not empirical measurements."
+file = "paper.pdf"
+line = 2
+occurrence = 1
+
+[[numbers.allow]]
+value = "4"
+reason = "Citation and pipeline-stage identifiers on PDF page 2; not empirical measurements."
+file = "paper.pdf"
+line = 2
+occurrence = 2
+
+[[numbers.allow]]
+value = "4"
+reason = "Citation and pipeline-stage identifiers on PDF page 2; not empirical measurements."
+file = "paper.pdf"
+line = 2
+occurrence = 3
+
+[[numbers.allow]]
+value = "30"
+reason = "Concrete loop-unrolling bound k=30 on PDF page 3; the Table I category counts remain unallowed."
+file = "paper.pdf"
+line = 3
+occurrence = 1
+
+[[numbers.allow]]
+value = "1"
+reason = "Big-O constant class O(1) on PDF page 3; not an empirical category count."
+file = "paper.pdf"
+line = 3
+occurrence = 1
+
+[[numbers.allow]]
+value = "1"
+reason = "Finding label on PDF page 4; not an empirical result."
+file = "paper.pdf"
+line = 4
+occurrence = 1
+
+[[numbers.allow]]
+value = "4"
+reason = "Exponent in the complexity expression O(N^4) on PDF page 5; not an experimental count."
+file = "paper.pdf"
+line = 5
+occurrence = 1
+
+[[numbers.allow]]
+value = "30"
+reason = "Concrete loop-unrolling bound and stated iteration bound on PDF page 5; Table II percentages remain result-derived."
+file = "paper.pdf"
+line = 5
+occurrence = 1
+
+[[numbers.allow]]
+value = "30"
+reason = "Concrete loop-unrolling bound and stated iteration bound on PDF page 5; Table II percentages remain result-derived."
+file = "paper.pdf"
+line = 5
+occurrence = 2
+
+[[numbers.allow]]
 value = "2"
 reason = "Exponent in asymptotic complexity notation; not an experimental count."
 file = "paper.pdf"
@@ -506,3 +611,332 @@ explore = "explore"
 experiments = "experiments"
 results = "results"
 report = []
+
+[[numbers.derive]]
+value = "11"
+expr = "table_ii_verification_outcomes.model_count"
+file = "paper.pdf"
+line = 1
+occurrence = 1
+
+[[numbers.derive]]
+value = "11"
+expr = "table_ii_verification_outcomes.model_count"
+file = "paper.pdf"
+line = 1
+occurrence = 2
+
+[[numbers.derive]]
+value = "11"
+expr = "table_ii_verification_outcomes.model_count"
+file = "paper.pdf"
+line = 1
+occurrence = 3
+
+[[numbers.derive]]
+value = "5"
+expr = "table_ii_verification_outcomes.table[\"DeepSeek R1\"].source_verdict_counts.TIMEOUT"
+file = "paper.pdf"
+line = 1
+occurrence = 1
+
+[[numbers.derive]]
+value = "5"
+expr = "table_ii_verification_outcomes.table[\"DeepSeek R1\"].source_verdict_counts.TIMEOUT"
+file = "paper.pdf"
+line = 1
+occurrence = 2
+
+[[numbers.derive]]
+value = "0"
+expr = "table_ii_verification_outcomes.table.Codestral.source_verdict_counts.blank"
+file = "paper.pdf"
+line = 2
+occurrence = 1
+
+[[numbers.derive]]
+value = "0"
+expr = "table_ii_verification_outcomes.table.Codestral.source_verdict_counts.blank"
+file = "paper.pdf"
+line = 2
+occurrence = 2
+
+[[numbers.derive]]
+value = "0"
+expr = "table_ii_verification_outcomes.table.Codestral.source_verdict_counts.blank"
+file = "paper.pdf"
+line = 2
+occurrence = 3
+
+[[numbers.derive]]
+value = "3"
+expr = "table_ii_verification_outcomes.table.o3.source_verdict_counts.TIMEOUT"
+file = "paper.pdf"
+line = 2
+occurrence = 1
+
+[[numbers.derive]]
+value = "5"
+expr = "table_ii_verification_outcomes.table[\"DeepSeek R1\"].source_verdict_counts.TIMEOUT"
+file = "paper.pdf"
+line = 2
+occurrence = 1
+
+[[numbers.derive]]
+value = "6"
+expr = "table_ii_verification_outcomes.table.Codestral.source_verdict_counts.TIMEOUT"
+file = "paper.pdf"
+line = 2
+occurrence = 1
+
+[[numbers.derive]]
+value = "7"
+expr = "table_ii_verification_outcomes.table[\"Grok 3\"].source_verdict_counts.TIMEOUT"
+file = "paper.pdf"
+line = 2
+occurrence = 1
+
+[[numbers.derive]]
+value = "7"
+expr = "table_ii_verification_outcomes.table[\"Grok 3\"].source_verdict_counts.TIMEOUT"
+file = "paper.pdf"
+line = 2
+occurrence = 2
+
+[[numbers.derive]]
+value = "7"
+expr = "table_ii_verification_outcomes.table[\"Grok 3\"].source_verdict_counts.TIMEOUT"
+file = "paper.pdf"
+line = 2
+occurrence = 3
+
+[[numbers.derive]]
+value = "0"
+expr = "table_ii_verification_outcomes.table.Codestral.source_verdict_counts.blank"
+file = "paper.pdf"
+line = 3
+occurrence = 1
+
+[[numbers.derive]]
+value = "0"
+expr = "table_ii_verification_outcomes.table.Codestral.source_verdict_counts.blank"
+file = "paper.pdf"
+line = 3
+occurrence = 2
+
+[[numbers.derive]]
+value = "0"
+expr = "table_ii_verification_outcomes.table.Codestral.source_verdict_counts.blank"
+file = "paper.pdf"
+line = 3
+occurrence = 3
+
+[[numbers.derive]]
+value = "0"
+expr = "table_ii_verification_outcomes.table.Codestral.source_verdict_counts.blank"
+file = "paper.pdf"
+line = 3
+occurrence = 4
+
+[[numbers.derive]]
+value = "0"
+expr = "table_ii_verification_outcomes.table.Codestral.source_verdict_counts.blank"
+file = "paper.pdf"
+line = 3
+occurrence = 5
+
+[[numbers.derive]]
+value = "0"
+expr = "table_ii_verification_outcomes.table.Codestral.source_verdict_counts.blank"
+file = "paper.pdf"
+line = 3
+occurrence = 6
+
+[[numbers.derive]]
+value = "0"
+expr = "table_ii_verification_outcomes.table.Codestral.source_verdict_counts.blank"
+file = "paper.pdf"
+line = 3
+occurrence = 7
+
+[[numbers.derive]]
+value = "0"
+expr = "table_ii_verification_outcomes.table.Codestral.source_verdict_counts.blank"
+file = "paper.pdf"
+line = 3
+occurrence = 8
+
+[[numbers.derive]]
+value = "0"
+expr = "table_ii_verification_outcomes.table.Codestral.source_verdict_counts.blank"
+file = "paper.pdf"
+line = 3
+occurrence = 9
+
+[[numbers.derive]]
+value = "0"
+expr = "table_ii_verification_outcomes.table.Codestral.source_verdict_counts.blank"
+file = "paper.pdf"
+line = 3
+occurrence = 10
+
+[[numbers.derive]]
+value = "11"
+expr = "table_ii_verification_outcomes.model_count"
+file = "paper.pdf"
+line = 3
+occurrence = 1
+
+[[numbers.derive]]
+value = "3"
+expr = "table_ii_verification_outcomes.table.o3.source_verdict_counts.TIMEOUT"
+file = "paper.pdf"
+line = 3
+occurrence = 1
+
+[[numbers.derive]]
+value = "35"
+expr = "table_ii_verification_outcomes.table[\"GPT-4.1\"].source_verdict_counts.UNSAT"
+file = "paper.pdf"
+line = 3
+occurrence = 1
+
+[[numbers.derive]]
+value = "5"
+expr = "table_ii_verification_outcomes.table[\"DeepSeek R1\"].source_verdict_counts.TIMEOUT"
+file = "paper.pdf"
+line = 3
+occurrence = 1
+
+[[numbers.derive]]
+value = "5"
+expr = "table_ii_verification_outcomes.table[\"DeepSeek R1\"].source_verdict_counts.TIMEOUT"
+file = "paper.pdf"
+line = 3
+occurrence = 2
+
+[[numbers.derive]]
+value = "8"
+expr = "table_ii_verification_outcomes.table[\"Llama 3.1 405B\"].source_verdict_counts.TIMEOUT"
+file = "paper.pdf"
+line = 3
+occurrence = 1
+
+[[numbers.derive]]
+value = "11"
+expr = "table_ii_verification_outcomes.model_count"
+file = "paper.pdf"
+line = 4
+occurrence = 1
+
+[[numbers.derive]]
+value = "11"
+expr = "table_ii_verification_outcomes.model_count"
+file = "paper.pdf"
+line = 4
+occurrence = 2
+
+[[numbers.derive]]
+value = "11"
+expr = "table_ii_verification_outcomes.model_count"
+file = "paper.pdf"
+line = 4
+occurrence = 3
+
+[[numbers.derive]]
+value = "5"
+expr = "table_ii_verification_outcomes.table[\"DeepSeek R1\"].source_verdict_counts.TIMEOUT"
+file = "paper.pdf"
+line = 4
+occurrence = 1
+
+[[numbers.derive]]
+value = "5"
+expr = "table_ii_verification_outcomes.table[\"DeepSeek R1\"].source_verdict_counts.TIMEOUT"
+file = "paper.pdf"
+line = 4
+occurrence = 2
+
+[[numbers.derive]]
+value = "11"
+expr = "table_ii_verification_outcomes.model_count"
+file = "paper.pdf"
+line = 5
+occurrence = 1
+
+[[numbers.derive]]
+value = "11"
+expr = "table_ii_verification_outcomes.model_count"
+file = "paper.pdf"
+line = 5
+occurrence = 2
+
+[[numbers.derive]]
+value = "3"
+expr = "table_ii_verification_outcomes.table.o3.source_verdict_counts.TIMEOUT"
+file = "paper.pdf"
+line = 5
+occurrence = 1
+
+[[numbers.derive]]
+value = "3"
+expr = "table_ii_verification_outcomes.table.o3.source_verdict_counts.TIMEOUT"
+file = "paper.pdf"
+line = 5
+occurrence = 2
+
+[[numbers.derive]]
+value = "5"
+expr = "table_ii_verification_outcomes.table[\"DeepSeek R1\"].source_verdict_counts.TIMEOUT"
+file = "paper.pdf"
+line = 5
+occurrence = 1
+
+[[numbers.derive]]
+value = "5"
+expr = "table_ii_verification_outcomes.table[\"DeepSeek R1\"].source_verdict_counts.TIMEOUT"
+file = "paper.pdf"
+line = 5
+occurrence = 2
+
+[[numbers.derive]]
+value = "5"
+expr = "table_ii_verification_outcomes.table[\"DeepSeek R1\"].source_verdict_counts.TIMEOUT"
+file = "paper.pdf"
+line = 5
+occurrence = 3
+
+[[numbers.derive]]
+value = "5"
+expr = "table_ii_verification_outcomes.table[\"DeepSeek R1\"].source_verdict_counts.TIMEOUT"
+file = "paper.pdf"
+line = 5
+occurrence = 4
+
+[[numbers.derive]]
+value = "3"
+expr = "table_ii_verification_outcomes.table.o3.source_verdict_counts.TIMEOUT"
+file = "paper.pdf"
+line = 6
+occurrence = 1
+
+[[numbers.derive]]
+value = "51"
+expr = "table_ii_verification_outcomes.table[\"DeepSeek R1\"].source_verdict_counts.UNSAT"
+file = "paper.pdf"
+line = 6
+occurrence = 1
+
+[[numbers.derive]]
+value = "58"
+expr = "table_ii_verification_outcomes.table.Codestral.source_verdict_counts.SAT"
+file = "paper.pdf"
+line = 6
+occurrence = 1
+
+[[numbers.derive]]
+value = "7"
+expr = "table_ii_verification_outcomes.table[\"Grok 3\"].source_verdict_counts.TIMEOUT"
+file = "paper.pdf"
+line = 6
+occurrence = 1
