@@ -1,7 +1,7 @@
 <p align="center">
   <h1 align="center">Tyr</h1>
   <p align="center">
-    <strong>A Hybrid Formal Verification Framework for LLM-Generated Code Optimizations</strong>
+    <strong>An Automated Formal Verification Tool for LLM-Generated Asymptotic Code Optimizations</strong>
   </p>
   <p align="center">
     <a href="https://www.python.org/"><img src="https://img.shields.io/badge/Python-3.12+-3776AB?logo=python&logoColor=white" alt="Python 3.12+"></a>
@@ -197,12 +197,15 @@ Requires the Tyr backend running locally (`uvicorn main:app --port 8000`).
 If you use Tyr in your research, please cite:
 
 ```bibtex
-@misc{tyr2025,
-  title   = {Tyr: A Hybrid Formal Verification Framework for LLM-Generated Code Optimizations},
-  author  = {Pankaj Kumar Bind},
-  year    = {2025},
-  url     = {https://github.com/<your-username>/tyr}
-}
+@INPROCEEDINGS{11822309,
+  author={Bind, Pankaj Kumar and Patel, Urvisha},
+  booktitle={2026 International Conference on Converging Intelligence (CICON)}, 
+  title={An Automated Formal Verification Tool for LLM-Generated Asymptotic Code Optimizations}, 
+  year={2026},
+  pages={1-6},
+  keywords={Modeling;Codes;Optimization;Printing;Testing;Programming;Large language models;Equations;Concrete;Tools;Asymptotic Optimization;Bounded Model Checking;Formal Verification;Large Language Models;Program Equivalence;SMT Solvers},
+  doi={10.1109/CICON71191.2026.11822309}}
+
 ```
 
 ## License
