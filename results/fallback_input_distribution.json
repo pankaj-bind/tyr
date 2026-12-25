@@ -1,0 +1,33 @@
+{
+ "source_rows": 2750,
+ "fallback_records_with_recorded_input_count": 1106,
+ "recorded_input_count_distribution": {
+  "24": 763,
+  "400": 314,
+  "500": 29
+ },
+ "current_generator_input_counts": {
+  "one_scalar_parameter": 30,
+  "one_list_parameter": 24,
+  "two_scalar_parameters": 400,
+  "three_scalar_parameters": 500
+ },
+ "interpretation": "Historical CSV error_detail records show multiple fallback sizes. The current generator returns a type-pool-sized set for one parameter, 20x20 inputs for two parameters, and 500 random tuples for three or more.",
+ "provenance": {
+  "schema": "https://github.com/ASSERT-KTH/assert-research-agent/blob/main/schemas/provenance-v1.json",
+  "command": [
+   "python",
+   "scripts/derive_fallback_input_distribution.py"
+  ],
+  "cwd": ".",
+  "inputs": [
+   {
+    "path": "data/verified",
+    "sha256": "17a9aa5c807ae2c9751edbff454aae6623d69f553f3133e4be8b85fe4ce115b3"
+   }
+  ],
+  "commit": "45c41d280d51defa004decb09dd0bacc011bf0bd",
+  "now": "2026-12-25T08:43:34+00:00",
+  "osaudit": "0.9.0"
+ }
+}
