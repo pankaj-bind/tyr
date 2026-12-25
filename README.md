@@ -79,8 +79,10 @@ distribution is reproduced from the verified CSVs' `error_detail` fields in
 `results/fallback_input_distribution.json`: 763 records report 24 inputs, 314
 report 400, and 29 report 500. The current fallback generator uses its input
 pool for one parameter (30 scalar or 24 list inputs), 400 combinations for two
-parameters, and 500 samples for three or more. Reproduce that result and its
-provenance with:
+parameters, and 500 samples for three or more. Those arity-specific code-path
+counts are represented as strings in the JSON so the two-parameter value does
+not falsely trace the PDF's general fixed-400-input claim. Reproduce that
+result and its provenance with:
 
 ```bash
 osaudit run --input data/verified -o results/fallback_input_distribution.json -- \

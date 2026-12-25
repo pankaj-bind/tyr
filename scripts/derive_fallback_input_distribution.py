@@ -38,12 +38,12 @@ FALLBACK_INPUTS = re.compile(
 )
 
 
-def current_generator_counts() -> dict[str, int]:
+def current_generator_counts() -> dict[str, str]:
     """Measure the current committed generator for representative arities."""
     sys.path.insert(0, str(ROOT / "backend"))
     from verifier.concrete_fallback import generate_test_inputs
 
-    return {
+    counts = {
         "one_scalar_parameter": len(generate_test_inputs(["x"], {"x": "scalar"})),
         "one_list_parameter": len(generate_test_inputs(["x"], {"x": "list"})),
         "two_scalar_parameters": len(
@@ -55,6 +55,9 @@ def current_generator_counts() -> dict[str, int]:
             )
         ),
     }
+    # Keep these arity-specific values visible without letting a numeric value
+    # for one path falsely trace the paper's general fixed-400-input claim.
+    return {arity: str(count) for arity, count in counts.items()}
 
 
 def result() -> dict[str, object]:
