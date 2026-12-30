@@ -1,18 +1,28 @@
 {
+ "data_schema": "schemas/fallback-input-distribution-v1.schema.json",
  "source_rows": 2750,
  "fallback_records_with_recorded_input_count": 1106,
- "recorded_input_count_distribution": {
-  "24": 763,
-  "400": 314,
-  "500": 29
- },
+ "historical_fallback_input_counts": [
+  {
+   "input_count": 24,
+   "record_count": 763
+  },
+  {
+   "input_count": 400,
+   "record_count": 314
+  },
+  {
+   "input_count": 500,
+   "record_count": 29
+  }
+ ],
  "current_generator_input_counts": {
-  "one_scalar_parameter": "30",
-  "one_list_parameter": "24",
-  "two_scalar_parameters": "400",
-  "three_scalar_parameters": "500"
+  "one_scalar_parameter": 30,
+  "one_list_parameter": 24,
+  "two_scalar_parameters": 400,
+  "three_scalar_parameters": 500
  },
- "interpretation": "Historical CSV error_detail records show multiple fallback sizes. The current generator returns a type-pool-sized set for one parameter, 20x20 inputs for two parameters, and 500 random tuples for three or more.",
+ "interpretation": "Historical CSV error_detail records show multiple fallback sizes. The current generator returns a type-pool-sized set for one parameter (30 for a scalar pool, 24 for a list pool), 20x20 inputs for two parameters, and 500 random tuples for three or more. These arity-specific counts do not establish a universal fixed fallback size.",
  "provenance": {
   "schema": "https://github.com/ASSERT-KTH/assert-research-agent/blob/main/schemas/provenance-v1.json",
   "command": [
@@ -26,8 +36,8 @@
     "sha256": "17a9aa5c807ae2c9751edbff454aae6623d69f553f3133e4be8b85fe4ce115b3"
    }
   ],
-  "commit": "e373847850fa50d0672388bd704dabd795f8a730",
-  "now": "2026-12-25T08:58:33+00:00",
+  "commit": "be56f6739e65480bb0206c87e7a38048c628d6fd",
+  "now": "2026-12-30T16:22:44+00:00",
   "osaudit": "0.9.0"
  }
 }
