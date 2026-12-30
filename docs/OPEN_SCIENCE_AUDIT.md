@@ -25,11 +25,14 @@ preprint or artifact version.
 - **Counterexample, PDF page 2:** the paper says `target = -3`. A current rerun
   of the committed case produced `target = -7497`. The repository does not
   contain the original solver log that would establish the published witness.
-- **Runtime, PDF pages 4–5:** `5,981 ms`, an average of `2.5 s`, and 13-second
-  timing statements have no committed raw timing logs. The page-5 number `13`
-  also occurs as bibliography citation `[13]`; that citation is nonempirical
-  and must be scoped separately from the two timing claims in any later audit
-  configuration update.
+- **Runtime, PDF pages 4–5:** `5,981 ms`, an average of `2.5 s`, and three
+  13-second timing statements have no committed fallback-stage timing logs.
+  The verified CSVs do contain `verify_latency_ms`, but
+  `src/evaluators/verify_llm_results.py` measures the whole `verify_pair` call;
+  it does not isolate fallback duration. Those values cannot be substituted
+  for the paper's fallback-specific average, maximum, or screenshot timing.
+  Bibliography citation `[13]` is nonempirical and is separate from the three
+  timing-number findings.
 - **Repository link, PDF page 1:** the published PDF does not prominently show
   the repository URL there. The repository is cited in the references on page
   6. A page-1 link belongs in a co-author-reviewed preprint/artifact revision.

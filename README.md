@@ -96,7 +96,10 @@ osaudit run --input data/verified -o results/fallback_input_distribution.json --
   python scripts/derive_fallback_input_distribution.py
 ```
 
-The remaining paper conflicts and missing evidence are recorded in
+The verified CSVs include per-row `verify_latency_ms` for the complete
+`verify_pair` call, not isolated fallback-stage duration. They therefore do
+not reproduce the paper's fallback-only average/maximum or its `5,981 ms`
+figure measurement. The remaining paper conflicts and missing evidence are recorded in
 [`docs/OPEN_SCIENCE_AUDIT.md`](docs/OPEN_SCIENCE_AUDIT.md). The local PDF is the
 published IEEE-CICON 2026 record. Its claims must not be silently changed; any
 correction belongs in a co-author-reviewed preprint or artifact revision.
