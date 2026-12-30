@@ -74,26 +74,32 @@ osaudit run --input data/benchmarks/tyr_benchmark_250.json \
   python scripts/derive_current_category_counts.py
 ```
 
-The fallback-count
-distribution is reproduced from the verified CSVs' `error_detail` fields in
-`results/fallback_input_distribution.json`: 763 records report 24 inputs, 314
-report 400, and 29 report 500. The current fallback generator uses its input
-pool for one parameter (30 scalar or 24 list inputs), 400 combinations for two
-parameters, and 500 samples for three or more. Those arity-specific code-path
-counts are represented as strings in the JSON so the two-parameter value does
-not falsely trace the PDF's general fixed-400-input claim. Reproduce that
-result and its provenance with:
+The fallback-count distribution is reproduced from the verified CSVs'
+`error_detail` fields in `results/fallback_input_distribution.json`: 763 records
+report 24 inputs, 314 report 400, and 29 report 500. Typed observations are
+listed separately from the current fallback generator's arity-specific counts;
+see `schemas/fallback-input-distribution-v1.schema.json`. These measurements do
+not establish a universal fixed-400-input behavior. Reproduce and compare all
+three committed scientific result payloads in one command with:
+
+```bash
+python scripts/reproduce_results.py
+```
+
+That command prints the recomputed content and checks it against the committed
+result payloads. It does not rewrite provenance. To regenerate a provenance
+block, use the corresponding `osaudit run` command below for that result file.
+For fallback distribution specifically:
 
 ```bash
 osaudit run --input data/verified -o results/fallback_input_distribution.json -- \
   python scripts/derive_fallback_input_distribution.py
 ```
 
-The PDF's repeated fixed 400-input description therefore needs co-author
-review. The repository has no separate fallback-duration measurements for the
-claimed 2.5-second average, 13-second maximum, or 5,981 ms figure example.
-`osaudit.toml` audits the PDF and both structured result files; these claims
-remain audit findings pending aligned source data or a paper revision.
+The remaining paper conflicts and missing evidence are recorded in
+[`docs/OPEN_SCIENCE_AUDIT.md`](docs/OPEN_SCIENCE_AUDIT.md). The local PDF is the
+published IEEE-CICON 2026 record. Its claims must not be silently changed; any
+correction belongs in a co-author-reviewed preprint or artifact revision.
 
 ## How It Works
 

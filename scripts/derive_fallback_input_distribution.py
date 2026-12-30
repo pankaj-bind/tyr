@@ -38,7 +38,7 @@ FALLBACK_INPUTS = re.compile(
 )
 
 
-def current_generator_counts() -> dict[str, str]:
+def current_generator_counts() -> dict[str, int]:
     """Measure the current committed generator for representative arities."""
     sys.path.insert(0, str(ROOT / "backend"))
     from verifier.concrete_fallback import generate_test_inputs
@@ -55,9 +55,7 @@ def current_generator_counts() -> dict[str, str]:
             )
         ),
     }
-    # Keep these arity-specific values visible without letting a numeric value
-    # for one path falsely trace the paper's general fixed-400-input claim.
-    return {arity: str(count) for arity, count in counts.items()}
+    return counts
 
 
 def result() -> dict[str, object]:
@@ -89,16 +87,19 @@ def result() -> dict[str, object]:
 
     total_rows = sum(row_counts.values())
     return {
+        "data_schema": "schemas/fallback-input-distribution-v1.schema.json",
         "source_rows": total_rows,
         "fallback_records_with_recorded_input_count": sum(counts.values()),
-        "recorded_input_count_distribution": {
-            str(n): counts[n] for n in sorted(counts)
-        },
+        "historical_fallback_input_counts": [
+            {"input_count": n, "record_count": counts[n]} for n in sorted(counts)
+        ],
         "current_generator_input_counts": current_generator_counts(),
         "interpretation": (
             "Historical CSV error_detail records show multiple fallback sizes. "
-            "The current generator returns a type-pool-sized set for one parameter, "
-            "20x20 inputs for two parameters, and 500 random tuples for three or more."
+            "The current generator returns a type-pool-sized set for one parameter "
+            "(30 for a scalar pool, 24 for a list pool), 20x20 inputs for two "
+            "parameters, and 500 random tuples for three or more. These arity-specific "
+            "counts do not establish a universal fixed fallback size."
         ),
     }
 
